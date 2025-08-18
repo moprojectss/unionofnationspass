@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+#scanner {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#mrz-input {
+  padding: 8px;
+  width: 250px;
+  font-size: 14px;
+}
+
+#scan-btn {
+  padding: 8px 12px;
+  font-size: 14px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+#scan-result {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #eee;
+}
